@@ -19,17 +19,6 @@ SMODS.current_mod.config_tab = function()
             nodes = {
               {
                 n = G.UIT.C,
-                config = {tooltip = {text = localize('tfl_vanilla_rebalance_info')}},
-                nodes = {
-                  create_toggle {
-                    label = localize('tfl_vanilla_rebalance'),
-                    ref_table = Trifolium.config,
-                    ref_value = "tfl_vanilla_rebalance"
-                  },
-                },
-              },
-              {
-                n = G.UIT.C,
                 config = {tooltip = {text = localize('tfl_enable_blue_info')}},
                 nodes = {
                   create_toggle {
