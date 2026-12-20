@@ -1,3 +1,19 @@
+## Trifolium
+
+All of Trifolium's vanilla changes and better now live in their final version in Balatro: King's Edition.
+
+GitHub: https://github.com/Seven-Leaf-Clover/BalatroKE
+
+Thunderstore: https://thunderstore.io/c/balatro/p/SevenLeafClover/BalatroKE/
+
+This means it's the end of Trifolium, sadly. My standard for design and balance has increased so much that it's impossible to rebalance mods without straight up remaking them and I don't want to do that. However, I will keep the mod rebalance of Trifolium up in case any of you have use for them.
+
+Please check out BalatroKE, it's everything this mod ever aspired to be.
+
+I'm grateful to all of you who tried the mod, it was a great experience. See you around <3
+
+## Old Description
+
 As I've come to play more and more mods, I realized that balance in most of them had been neglected. 
 Particularly as it pertains to higher difficulties and while it's completely understandable that people focus
 on creative expression making them, it does leave a big gap for people like me who enjoy the base game for how well balanced it is and the challenge it provides.
