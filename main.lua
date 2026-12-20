@@ -54,9 +54,6 @@ assert(SMODS.load_file('libs/ui.lua'))()
 
 --- Stakes
 if Trifolium.config.tfl_blue_stake_rework then
-assert(SMODS.load_file('tweaks/vanilla/stakes/blue.lua'))()
-assert(SMODS.load_file('tweaks/trifolium/stakes/emerald.lua'))()
-assert(SMODS.load_file('tweaks/trifolium/stakes/spectral.lua'))()
 assert(SMODS.load_file('tweaks/trifolium/stakes/opal.lua'))()
 end
 
@@ -67,54 +64,10 @@ end
 
 --- Card Support
 if Trifolium.config.tfl_card_support_one then
--- Jokers
-assert(SMODS.load_file('tweaks/trifolium/jokers/rare/clover.lua'))()
 -- Spectrals
 assert(SMODS.load_file('tweaks/trifolium/consumables/spectral/pit.lua'))()
 end
 --
-
-
-
-
-
------ Vanilla
-
-if Trifolium.config.tfl_vanilla_rebalance then
--- Jokers
-local subdir = "tweaks/vanilla/jokers"
-local jokers = NFS.getDirectoryItems(SMODS.current_mod.path .. "/" .. subdir)  
-    for k, filename in pairs(jokers) do
-        assert(SMODS.load_file(subdir .. "/" .. filename))()  
-    end
--- Consumables
-assert(SMODS.load_file('tweaks/vanilla/consumables/tarots.lua'))()
-assert(SMODS.load_file('tweaks/vanilla/consumables/spectrals.lua'))()
-assert(SMODS.load_file('tweaks/vanilla/consumables/planets.lua'))()
--- Enhancements
-assert(SMODS.load_file('tweaks/vanilla/enhancement/glass.lua'))()
--- Vouchers
-assert(SMODS.load_file('tweaks/vanilla/vouchers/vouchers.lua'))()
--- Tags
-local subdir = "tweaks/vanilla/tags"
-local tags = NFS.getDirectoryItems(SMODS.current_mod.path .. "/" .. subdir)  
-    for k, filename in pairs(tags) do
-        assert(SMODS.load_file(subdir .. "/" .. filename))()  
-    end
--- Boosters
-local subdir = "tweaks/vanilla/boosters"
-local boosters = NFS.getDirectoryItems(SMODS.current_mod.path .. "/" .. subdir)  
-    for k, filename in pairs(boosters) do
-        assert(SMODS.load_file(subdir .. "/" .. filename))()  
-    end
--- Decks
-assert(SMODS.load_file('tweaks/vanilla/decks/green.lua'))()
-assert(SMODS.load_file('tweaks/vanilla/decks/ghost.lua'))()
--- Bans
-assert(SMODS.load_file('tweaks/vanilla/bans.lua'))()
-end
-
-
 
 
 
