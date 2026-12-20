@@ -2,30 +2,6 @@ return {
     descriptions = {
       -- Stakes
          Stake = {
-           -- Vanilla Stakes
-             stake_blue = Trifolium.config.tfl_blue_stake_rework and {
-                 name = "Blue Stake",
-                 text = {
-                     "Required score scales",
-                     "faster for each {C:attention}Ante",
-                     "{s:0.8}Applies all previous Stakes"
-                 },    
-             } or {},
-           -- Trifolium's Stakes  
-             stake_tfl_emerald = {
-                 name = "Emerald Stake",
-                 text = { 
-                     "{C:attention}+1{} Shop slot",
-                     "{s:0.8}Applies all previous Stakes"
-                 },
-             },
-             stake_tfl_spectral = {
-                 name = "Sapphire Stake",
-                 text = { 
-                     "{C:spectral}Spectral{} Packs appear more often",
-                     "{s:0.8}Applies all previous Stakes"
-                 },
-             },
              stake_tfl_opal = {
                  name = "Opal Stake",
                  text = { 
@@ -50,24 +26,7 @@ return {
                  },
              },
          },
-      -- Vanilla Tarots
-         Tarot = {
-             c_lovers = {
-                 text = {
-                     "Enhances {C:attention}#1#{} selected",
-                     "cards to {C:attention}Wild Cards{}",
-                 },
-             },
-         },   
-      -- Vanilla Spectrals
          Spectral = {
-            c_sigil = {
-                 text = {
-                     "Converts all cards in",
-                     "hand to {C:attention}selected suit{}.",
-                     "{C:attention}Halve{} your money",
-                 },
-            },
           -- Trifolium Spectrals  
             c_tfl_pit = {
                  name = "Pit",
@@ -110,81 +69,7 @@ return {
                  },
              },
          },
-       --Vanilla Tags 
          Tag = {
-            tag_uncommon = {
-                text = { 
-                    "Shop has a {C:attention}25%{} off",
-                    "{C:green}Uncommon Joker",
-                    "{C:inactive,s:0.8}(Without Stickers)",
-                }
-            },
-            tag_rare = {
-                text = { 
-                    "Shop has a {C:attention}25%{} off",
-                    "{C:red}Rare Joker",
-                    "{C:inactive,s:0.8}(Without Stickers)", 
-            }
-            },
-            tag_negative = {
-                text = { 
-                    "Next base edition shop",
-                    "Joker is {C:attention}25%{} off and",
-                    "becomes {C:dark_edition}Negative",
-                    "{C:inactive,s:0.8}(Without Stickers)",
-                }
-            },
-            tag_foil = {
-                text = { 
-                    "Next base edition shop",
-                    "Joker is {C:attention}25%{} off and",
-                    "becomes {C:dark_edition}Foil",
-                    "{C:inactive,s:0.8}(Without Stickers)",
-                }
-            },
-            tag_holo = {
-                text = {
-                    "Next base edition shop",
-                    "Joker is {C:attention}25%{} off and",
-                    "becomes {C:dark_edition}Holographic",
-                    "{C:inactive,s:0.8}(Without Stickers)",
-                }
-            },
-            tag_polychrome = {
-                text = {
-                    "Next base edition shop",
-                    "Joker is {C:attention}25%{} off and",
-                    "becomes {C:dark_edition}Polychrome",
-                    "{C:inactive,s:0.8}(Without Stickers)",
-                }
-            },
-            tag_meteor = {
-                text = { 
-                    "Upgrade {C:attention}5{} random",
-                    "{C:attention}poker hands",
-                }
-            },
-            tag_orbital = {
-                text = { 
-                    'Upgrade most played',
-                    '{C:attention}poker hand{} by',
-                    '{C:attention}#1#{} levels',
-                }
-            },
-            tag_standard = {
-                text = { 
-                    'Add {C:attention}#1#{} cards of',
-                    'your most played',
-                    '{C:attention}rank{} to deck',
-                    '{C:inactive}(Currently {C:attention}#2#{}{C:inactive})'
-                }
-            },
-            tag_ethereal = {
-                text = { 
-                    'Gives a free',
-                    '{C:spectral}Jumbo Spectral Pack'
-                }
-            },
           -- Opandora's Tags
             tag_opan_focus = {
                 name = "Marker Tag",
@@ -197,69 +82,6 @@ return {
             },
         }, 
         Joker = {
-          --- Vanilla Jokers
-           -- Common Jokers
-            j_ticket = {
-                 name = "Golden Ticket",
-	         text = {
-		     "{C:attention}Booster Packs{} cost {C:money}$#1#{}",
-		     "less per {C:attention}Gold Card{}",
-		     "in your {C:attention}full deck",
-		     "{C:inactive}(Currently {C:money}$#2#{} {C:inactive}less)"
-				
-	         },
-	    },
-	    j_riff_raff = {
-                 name = "Riff-Raff",
-	         text = {
-		     "When {C:attention}Blind{} is selected",
-		     "or skipped, create",
-                     "{C:attention}#1# {C:blue}Common{C:attention} Jokers",
-                     "{C:inactive}(Must have room)",
-				
-	         },
-	    },
-	   -- Uncommon Jokers
-            j_marble = {
-                 name = "Marble Joker",
-	         text = {
-		     "Adds one {C:attention}Stone{} card",
-                     "to deck when a {C:attention}Blind{}",
-                     "is selected or skipped",
-				
-	         },
-	    },
-	    j_cartomancer = {
-                 name = "Cartomancer",
-	         text = {
-		     "Create a {C:tarot}Tarot{}",
-                     "card when {C:attention}Blind{} is",
-                     "selected or skipped",
-                     "{C:inactive}(Must have room)",
-				
-	         },
-	    },
-           -- Rare Jokers
-            j_dusk = {
-                 name = "Dusk",
-	         text = {
-		     "Retrigger all played",
-		     "cards in {C:attention}final hand",
-		     "of round, twice"
-				
-	         },
-	    },
-	  --- Trifolium Jokers
-	   -- Rare Jokers
-	    j_tfl_clover = {
-                 name = "Clover",
-	         text = {
-		     "Triples all {C:attention}listed",
-		     "{C:green,E:1,S:1.1}probabilities",
-		     "{C:inactive}(ex: {C:green}1 in 4{C:inactive} -> {C:green}3 in 4{C:inactive})"
-				
-	         },
-	    },
           --- Opandora's Jokers
            -- Common Jokers 
             j_opan_encore = {
@@ -727,22 +549,6 @@ return {
             },  
         },
         Other = {
-            tfl_emerald_sticker = {
-                name = "Emerald Sticker",
-                text = {
-                    "Used this Joker",
-                    "to win on {C:attention}Emerald",
-                    "{C:attention}Stake{} difficulty",
-                },
-            },
-            tfl_spectral_sticker = {
-                name = "Sapphire Sticker",
-                text = {
-                    "Used this Joker",
-                    "to win on {C:attention}Sapphire",
-                    "{C:attention}Stake{} difficulty",
-                },
-            },
             tfl_opal_sticker = {
                 name = "Opal Sticker",
                 text = {
@@ -781,11 +587,9 @@ return {
                                  "{C:attention}Stakes{} and {C:attention}Card Waves{}",
                                  "{s:0.9}(Disable to only play mod rebalance!)",
              },
-             tfl_blue_stake_rework = 'Stake Rework',
+             tfl_blue_stake_rework = 'Opal Stake',
              tfl_enable_blue_info = {
-                                 "Eases the transition towards",
-                                 "higher stakes by reworking",
-                                 "the {C:attention}Stake{} system",
+                                 "Adds the Opal Stake",
                                  "{s:0.9}(Read the changelog for more info!)",
              },
              tfl_new_stakes = 'Negative Stakes',
